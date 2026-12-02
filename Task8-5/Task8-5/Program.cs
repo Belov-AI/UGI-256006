@@ -18,17 +18,17 @@ namespace Task8_5
 
             double leftBound=0;
 
-            while(F(leftBound,a,b,c) <= -epsilon)
+            while(F(leftBound,a,b,c) <= epsilon)
                 leftBound--;
 
             var rightBound = 0.0;
 
-            while (rightBound >= epsilon)
+            while (F(rightBound, a, b, c) >= -epsilon)
                 rightBound++;
 
             double x = 0;
 
-            while(rightBound - leftBound > 2 * epsilon)
+            while(rightBound - leftBound > epsilon)
             {
                 x = (leftBound + rightBound) / 2;
 
