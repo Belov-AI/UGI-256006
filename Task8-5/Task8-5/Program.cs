@@ -16,7 +16,7 @@ namespace Task8_5
 
             var epsilon = InputNumber("Введите точность вычислений");
 
-            double leftBound = 0;
+            double leftBound=0;
 
             while(F(leftBound,a,b,c) <= -epsilon)
                 leftBound--;
